@@ -1,19 +1,25 @@
 ## Welcome! 👋
 
 ### About Me
-I am a software and security engineer with an interest in DevOps, automation, AI applications, Blockchain, and more. I've dabbled in many languages but currently lean on Python and Terraform. My blog and programming writeups are available [on my site](https://dotslash.vercel.app/). 
+I'm a **Cloud Security Engineer** with a strong DevOps background, specializing in securing cloud infrastructure and building automation that scales. My day-to-day involves vulnerability management, writing security tooling in Python and Terraform, and making security decisions that keep our systems resilient.
 
-Jacob Gilhaus    
-M.S. Computer Engineering, Washington University in St. Louis 
+**Jacob Gilhaus**
 
-### About my Github
-[![Jacob's github stats](https://github-readme-stats.vercel.app/api?username=JG3233&theme=radical&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JG3233&theme=radical&count_private=true&langs_count=10" />
+---
 
+### 🛠️ Skills & Expertise
 
-### Some Skills and areas of study 
+**Cloud & Infrastructure**
+- ☁️ Oracle Cloud Infrastructure (OCI)
+- 🐳 Docker & Containerization
+- 🏗️ Infrastructure as Code (Terraform)
 
-![](https://img.shields.io/badge/Editor-VSCode-informational?style=flat&logo=<LOGO_NAME>&logoColor=white&color=34ff34)
-![](https://img.shields.io/badge/OS-MacOS-informational?style=flat&logo=<LOGO_NAME>&logoColor=white&color=34ff34)
-![](https://img.shields.io/badge/Leveraging-Python-informational?style=flat&logo=<LOGO_NAME>&logoColor=white&color=34ff34)
-![](https://img.shields.io/badge/Learning-Security-informational?style=flat&logo=<LOGO_NAME>&logoColor=white&color=34ff34)
+**Security Engineering**
+- 🔒 Cloud Security & Hardening
+- 🛡️ Vulnerability Management
+- 🤖 Security Automation & Tooling
+
+**Development & DevOps**
+- 🐍 Python
+- 🔄 CI/CD Pipelines
+- ⚙️ DevOps Automation
